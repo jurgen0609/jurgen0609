@@ -3,11 +3,11 @@
 **Consultor senior de BI y datos, Lima. Convierto datos dispersos en decisiones confiables.**
 
 > **English summary:** senior BI and data consultant in Lima, Peru. I lead BI, data and applied AI projects, from
-> the requirement with the business to the solution in production. More than 6 years in mining, banking,
+> the requirement with the business to the solution in production. More than 7 years in mining, banking,
 > healthcare and education. The site is also in English at [jurgenmaldonado.com/en/](https://jurgenmaldonado.com/en/).
 
 Lidero proyectos de BI, datos e IA aplicada: del requerimiento con el negocio a la solución en producción.
-Más de 6 años de experiencia, más de 50 pipelines de datos construidos y más de 100 reportes y dashboards
+Más de 7 años de experiencia, más de 50 pipelines de datos construidos y más de 100 reportes y dashboards
 entregados en minería, banca, salud y educación.
 
 Mi método, con cualquier herramienta: requerimiento, ingesta, calidad, modelo y reporte, en producción y con su
