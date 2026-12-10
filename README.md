@@ -30,6 +30,22 @@ sin cuenta.
 [Abrir el reporte en vivo](https://app.powerbi.com/view?r=eyJrIjoiNTU5M2M2MTYtOWZmZC00OTIyLWJiMWEtNTY3OGRlNWQ5YWRiIiwidCI6IjcwMTVkNGQxLTA2YmMtNDg0MS04NmM3LTBhOWQxMmZiYTgyZiIsImMiOjR9) |
 [Leer el caso](https://jurgenmaldonado.com/proyectos/itsm-analytics-e2e/)
 
+## Reportes por área
+
+Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de empresas ficticias.
+
+**Planeamiento financiero** (Finanzas, banca): ¿cumplimos la utilidad del plan?
+[Ver la ficha](https://jurgenmaldonado.com/reportes/finanzas-banca/) |
+[Código](https://github.com/jurgen0609/bi-report-gallery#planeamiento-financiero)
+
+[![Planeamiento financiero: cinco cifras grandes, puente del plan al real y acumulado del año](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/finanzas-banca-p1.png)](https://jurgenmaldonado.com/reportes/finanzas-banca/)
+
+**Carguío y acarreo** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
+[Ver la ficha](https://jurgenmaldonado.com/reportes/operaciones-mineria/) |
+[Código](https://github.com/jurgen0609/bi-report-gallery#carguío-y-acarreo)
+
+[![Carguío y acarreo: desvío contra el plan, avance del turno y lista de acciones por prioridad](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/operaciones-mineria-p1.png)](https://jurgenmaldonado.com/reportes/operaciones-mineria/)
+
 ## Este sitio
 
 [jurgenmaldonado.com](https://github.com/jurgen0609/jurgenmaldonado.com): el sitio, en español y en inglés. Astro
@@ -38,6 +54,7 @@ NO-GO.
 
 ## Stack en el código público
 
-Python, SQL Server, Power BI (PBIP, TMDL, DAX), Docker, GitHub Actions, Astro, Cloudflare Workers.
+Python, SQL Server, DuckDB, dbt, Power BI (PBIP, TMDL, DAX, Deneb), Docker, GitHub Actions, Astro,
+Cloudflare Workers.
 
 Certificación: Microsoft Power BI Data Analyst (PL-300), en el [CV](https://jurgenmaldonado.com/cv/).
