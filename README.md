@@ -55,6 +55,12 @@ Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de e
 
 [![Planeamiento financiero: cinco cifras grandes, puente del plan al real y acumulado del año](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/finanzas-banca-p1.png)](https://jurgenmaldonado.com/reportes/finanzas-banca/)
 
+**Seguimiento comercial** (Comercial, banca): ¿llegamos a la meta de desembolsos de la semana y quién nos dejó atrás?
+[Ver la ficha](https://jurgenmaldonado.com/reportes/comercial-banca/) |
+[Código](https://github.com/jurgen0609/bi-report-gallery#seguimiento-comercial)
+
+[![Seguimiento comercial: avance de la semana y zona más atrasada, cuatro cifras, ranking de zonas y embudo de solicitudes](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/comercial-banca-p1.png)](https://jurgenmaldonado.com/reportes/comercial-banca/)
+
 **Carguío y acarreo** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
 [Ver la ficha](https://jurgenmaldonado.com/reportes/operaciones-mineria/) |
 [Código](https://github.com/jurgen0609/bi-report-gallery#carguío-y-acarreo)
