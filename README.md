@@ -67,6 +67,12 @@ Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de e
 
 [![Carguío y acarreo: desvío contra el plan, avance del turno y lista de acciones por prioridad](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/operaciones-mineria-p1.png)](https://jurgenmaldonado.com/reportes/operaciones-mineria/)
 
+**Deserción estudiantil** (Retención, educación superior): ¿a qué alumnos llamo primero y por qué?
+[Ver la ficha](https://jurgenmaldonado.com/reportes/desercion-educacion/) |
+[Código](https://github.com/jurgen0609/bi-report-gallery#deserción-estudiantil)
+
+[![Deserción estudiantil: lista de alumnos por riesgo de abandono, con sus razones y los que caben en la semana marcados](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/desercion-educacion-p1.png)](https://jurgenmaldonado.com/reportes/desercion-educacion/)
+
 ## Este sitio
 
 [jurgenmaldonado.com](https://github.com/jurgen0609/jurgenmaldonado.com): el sitio, en español y en inglés. Astro
