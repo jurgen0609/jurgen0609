@@ -61,11 +61,11 @@ Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de e
 
 [![Seguimiento comercial: avance de la semana y zona más atrasada, cuatro cifras, ranking de zonas y embudo de solicitudes](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/comercial-banca-p1.png)](https://jurgenmaldonado.com/reportes/comercial-banca/)
 
-**Carguío y acarreo** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
+**Producción de mina** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
 [Ver la ficha](https://jurgenmaldonado.com/reportes/operaciones-mineria/) |
-[Código](https://github.com/jurgen0609/bi-report-gallery#carguío-y-acarreo)
+[Código](https://github.com/jurgen0609/bi-report-gallery#producción-de-mina)
 
-[![Carguío y acarreo: desvío contra el plan, avance del turno y lista de acciones por prioridad](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/operaciones-mineria-p1.png)](https://jurgenmaldonado.com/reportes/operaciones-mineria/)
+[![Producción de mina: avance vs plan, variación por pala, avisos por prioridad y camiones produciendo](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/operaciones-mineria-p1.png)](https://jurgenmaldonado.com/reportes/operaciones-mineria/)
 
 **Deserción estudiantil** (Retención, educación superior): ¿a qué alumnos llamo primero y por qué?
 [Ver la ficha](https://jurgenmaldonado.com/reportes/desercion-educacion/) |
