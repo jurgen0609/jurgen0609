@@ -25,7 +25,7 @@ simulada, ingesta incremental idempotente, un data warehouse en SQL Server con 1
 quality, 9 cifras de control que deben cuadrar antes de publicar y un reporte Power BI de 6 páginas que se abre
 sin cuenta.
 
-[![Página Resumen del reporte: SLA, tiempos de resolución y volumen de marzo a mayo de 2016](https://raw.githubusercontent.com/jurgen0609/itsm-analytics-e2e/main/docs/img/resumen-claro.png)](https://app.powerbi.com/view?r=eyJrIjoiNTU5M2M2MTYtOWZmZC00OTIyLWJiMWEtNTY3OGRlNWQ5YWRiIiwidCI6IjcwMTVkNGQxLTA2YmMtNDg0MS04NmM3LTBhOWQxMmZiYTgyZiIsImMiOjR9)
+[![Página Resumen del reporte: SLA, tiempos de resolución y volumen de marzo a mayo de 2016](https://raw.githubusercontent.com/jurgen0609/itsm-analytics-e2e/main/docs/img/resumen.png)](https://app.powerbi.com/view?r=eyJrIjoiNTU5M2M2MTYtOWZmZC00OTIyLWJiMWEtNTY3OGRlNWQ5YWRiIiwidCI6IjcwMTVkNGQxLTA2YmMtNDg0MS04NmM3LTBhOWQxMmZiYTgyZiIsImMiOjR9)
 
 [Abrir el reporte en vivo](https://app.powerbi.com/view?r=eyJrIjoiNTU5M2M2MTYtOWZmZC00OTIyLWJiMWEtNTY3OGRlNWQ5YWRiIiwidCI6IjcwMTVkNGQxLTA2YmMtNDg0MS04NmM3LTBhOWQxMmZiYTgyZiIsImMiOjR9) |
 [Leer el caso](https://jurgenmaldonado.com/proyectos/itsm-analytics-e2e/)
@@ -37,7 +37,7 @@ sin cuenta.
 ¿Puede un agente de IA responder sobre la mesa de servicio con la misma cifra que el reporte, o decir que no puede?
 Un agente con la API de Claude elige una de 11 métricas de un catálogo cerrado mediante 4 herramientas estrictas; el
 código escribe el SQL, pone cada número en la respuesta y deja el enlace a la página del reporte donde comprobarlo.
-60 de 60 preguntas correctas en su set dorado, a 0.00060 USD por pregunta en promedio.
+60 de 60 preguntas correctas en su set dorado.
 
 [![Respuesta del agente en la consola: el backlog al 31 de mayo de 2016, con la definición, la población, el SQL y el enlace al reporte](https://raw.githubusercontent.com/jurgen0609/itsm-data-agent/main/docs/img/demo-poster.png)](https://jurgenmaldonado.com/proyectos/itsm-data-agent/)
 
@@ -47,7 +47,7 @@ código escribe el SQL, pone cada número en la respuesta y deja el enlace a la 
 
 ## Reportes por área
 
-Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de empresas ficticias.
+Reportes de Power BI diseñados para quien los lee, sobre empresas ficticias, con datos de ejemplo o públicos.
 
 **Planeamiento financiero** (Finanzas, banca): ¿cumplimos la utilidad del plan?
 [Ver la ficha](https://jurgenmaldonado.com/reportes/finanzas-banca/) |

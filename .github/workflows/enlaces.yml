@@ -1,0 +1,44 @@
+# Propósito : comprueba que los enlaces y las imágenes del README de perfil respondan.
+# Entradas  : README.md y lychee.toml; lychee fijado por versión y sha256. No usa secretos.
+# Salidas   : el job falla si algún enlace o imagen no responde.
+# Ejecución : en cada push, cada lunes y a mano.
+
+name: Enlaces
+
+on:
+  push:
+  schedule:
+    # Los lunes: un enlace puede romperse sin que este repo cambie.
+    - cron: "17 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      LYCHEE_VERSION: 0.24.2
+      # sha256 de lychee-x86_64-unknown-linux-gnu.tar.gz, del digest del asset de la release.
+      LYCHEE_SHA256: 1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Instalar lychee
+        run: |
+          archivo="lychee-x86_64-unknown-linux-gnu.tar.gz"
+          curl -sSfL -o "$RUNNER_TEMP/$archivo" \
+            "https://github.com/lycheeverse/lychee/releases/download/lychee-v${LYCHEE_VERSION}/$archivo"
+          echo "$LYCHEE_SHA256  $RUNNER_TEMP/$archivo" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/bin"
+          # El tarball trae el binario dentro de una carpeta con el nombre de la plataforma.
+          tar -xzf "$RUNNER_TEMP/$archivo" -C "$RUNNER_TEMP/bin" --strip-components=1 \
+            "lychee-x86_64-unknown-linux-gnu/lychee"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Enlaces e imágenes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: lychee README.md
