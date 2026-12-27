@@ -61,6 +61,13 @@ Reportes de Power BI diseñados para quien los lee, sobre datos sintéticos de e
 
 [![Seguimiento comercial: avance de la semana y zona más atrasada, cuatro cifras, ranking de zonas y embudo de solicitudes](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/comercial-banca-p1.png)](https://jurgenmaldonado.com/reportes/comercial-banca/)
 
+**Retención de enfermería** (Recursos humanos, salud): ¿se va más gente que el año pasado, y dónde? Los datos se cargan en
+Microsoft Fabric, con PySpark en el Lakehouse y T-SQL en el Warehouse.
+[Ver la ficha](https://jurgenmaldonado.com/reportes/retencion-salud/) |
+[Código](https://github.com/jurgen0609/bi-report-gallery#retención-de-enfermería)
+
+[![Retención de enfermería: cuatro cifras, salidas por servicio con su acción y su responsable, y motivos de salida](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/retencion-salud-p1.png)](https://jurgenmaldonado.com/reportes/retencion-salud/)
+
 **Producción de mina** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
 [Ver la ficha](https://jurgenmaldonado.com/reportes/operaciones-mineria/) |
 [Código](https://github.com/jurgen0609/bi-report-gallery#producción-de-mina)
@@ -81,7 +88,7 @@ NO-GO.
 
 ## Stack en el código público
 
-Python, SQL Server, DuckDB, dbt, Power BI (PBIP, TMDL, DAX, Deneb), API de Claude (Messages API, tool use),
-Docker, GitHub Actions, Astro, Cloudflare Workers.
+Python, SQL Server, T-SQL, Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines), PySpark, DuckDB, dbt, Power BI
+(PBIP, TMDL, DAX, Deneb), API de Claude (Messages API, tool use), Docker, GitHub Actions, Astro, Cloudflare Workers.
 
 Certificación: Microsoft Power BI Data Analyst (PL-300), en el [CV](https://jurgenmaldonado.com/cv/).
