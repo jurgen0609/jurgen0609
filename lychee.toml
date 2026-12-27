@@ -1,0 +1,11 @@
+# Revisión de enlaces e imágenes del README de perfil.
+
+max_retries = 3
+retry_wait_time = 4
+timeout = 20
+accept = ["200..=299"]
+include_mail = false
+no_progress = true
+
+# LinkedIn responde 999 a todo cliente automático aunque el perfil exista: se revisa a mano.
+exclude = ['^https://www\.linkedin\.com/']
