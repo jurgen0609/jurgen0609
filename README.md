@@ -83,8 +83,8 @@ Microsoft Fabric, con PySpark en el Lakehouse y T-SQL en el Warehouse.
 ## Este sitio
 
 [jurgenmaldonado.com](https://github.com/jurgen0609/jurgenmaldonado.com): el sitio, en español y en inglés. Astro
-sobre Cloudflare Workers, con una content security policy estricta, CI y un quality gate local con veredicto GO o
-NO-GO.
+sobre Cloudflare Workers, con una content security policy estricta, CI y un quality gate local que revisa estilo,
+enlaces, secretos, rendimiento y cifras contra su fuente.
 
 ## Stack en el código público
 
