@@ -68,7 +68,8 @@ Microsoft Fabric, con PySpark en el Lakehouse y T-SQL en el Warehouse.
 
 [![Retención de enfermería: cuatro cifras, salidas por servicio con su acción y su responsable, y motivos de salida](https://raw.githubusercontent.com/jurgen0609/bi-report-gallery/main/docs/img/retencion-salud-p1.png)](https://jurgenmaldonado.com/reportes/retencion-salud/)
 
-**Producción de mina** (Operaciones, minería): ¿vamos al ritmo del plan del turno?
+**Producción de mina** (Operaciones, minería): ¿vamos al ritmo del plan del turno? Los datos se cargan en
+Databricks, con un pipeline de Lakeflow en PySpark y SQL.
 [Ver la ficha](https://jurgenmaldonado.com/reportes/operaciones-mineria/) |
 [Código](https://github.com/jurgen0609/bi-report-gallery#producción-de-mina)
 
@@ -88,7 +89,8 @@ enlaces, secretos, rendimiento y cifras contra su fuente.
 
 ## Stack en el código público
 
-Python, SQL Server, T-SQL, Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines), PySpark, DuckDB, dbt, Power BI
-(PBIP, TMDL, DAX, Deneb), API de Claude (Messages API, tool use), Docker, GitHub Actions, Astro, Cloudflare Workers.
+Python, SQL Server, T-SQL, Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines), Databricks (Lakeflow,
+Auto Loader), PySpark, DuckDB, dbt, Power BI (PBIP, TMDL, DAX, Deneb), API de Claude (Messages API, tool use), Docker,
+GitHub Actions, Astro, Cloudflare Workers.
 
 Certificación: Microsoft Power BI Data Analyst (PL-300), en el [CV](https://jurgenmaldonado.com/cv/).
