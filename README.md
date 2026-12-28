@@ -87,7 +87,7 @@ Databricks, con un pipeline de Lakeflow en PySpark y SQL.
 sobre Cloudflare Workers, con una content security policy estricta, CI y un quality gate local que revisa estilo,
 enlaces, secretos, rendimiento y cifras contra su fuente.
 
-## Stack en el código público
+## Stack
 
 Python, SQL Server, T-SQL, Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines), Databricks (Lakeflow,
 Auto Loader), PySpark, DuckDB, dbt, Power BI (PBIP, TMDL, DAX, Deneb), API de Claude (Messages API, tool use), Docker,
